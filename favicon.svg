@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="8" fill="#133C3B"/>
+  <path d="M10 42c8-10 14-6 22-14 8-8 14-4 22-12" stroke="#F8F7F4" stroke-width="1.6" opacity=".55"/>
+  <path d="M10 50c8-8 16-4 22-12 7-8 14-5 22-12" stroke="#B5653B" stroke-width="1.6"/>
+  <text x="32" y="30" text-anchor="middle" fill="#F8F7F4" font-family="Georgia, serif" font-size="16" font-weight="600">CH</text>
+</svg>
